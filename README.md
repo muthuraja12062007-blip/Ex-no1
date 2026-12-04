@@ -1,4 +1,4 @@
-JEEVA ADITHIYAN SK 212225060102
+MUTHU RAJA V 212225060172
 # Arithmetic-operation-using-8086
 # 8086 Assembly Language Programs for Arithmetic Operations
 
@@ -68,7 +68,8 @@ END
 ---
 
 ## OUTPUT IMAGE FROM MASM SOFTWARE
-<img width="1079" height="939" alt="image" src="https://github.com/user-attachments/assets/98d88b6c-2fb5-41fc-be57-7360f5ffc819" />
+<img width="1600" height="714" alt="image" src="https://github.com/user-attachments/assets/b75ce345-03fd-4014-8a8d-d942835b0fd9" />
+
 
 
 ## 2. SUBTRACTION
@@ -122,7 +123,8 @@ END
 
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
-<img width="1079" height="988" alt="image" src="https://github.com/user-attachments/assets/fe38a510-c11e-4ffb-a371-b7b2307a1a74" />
+<img width="1600" height="714" alt="image" src="https://github.com/user-attachments/assets/b9d886fd-4e50-4029-8b95-03a180a4e3b3" />
+
 
 
 ## 3. MULTIPLICATION
@@ -172,7 +174,8 @@ END
 ---
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
-<img width="1079" height="1495" alt="image" src="https://github.com/user-attachments/assets/35a8cbce-72ef-4ef6-b223-533e61f7250d" />
+<img width="1601" height="900" alt="image" src="https://github.com/user-attachments/assets/660f44d4-813d-4912-bad4-f477a868d407" />
+
 
 
 ## 4. DIVISION
@@ -218,7 +221,8 @@ END
 
 ---
 ## OUTPUT FROM MASM SOFTWARE
-<img width="1079" height="1526" alt="image" src="https://github.com/user-attachments/assets/f8e8f577-6b67-485d-9c4d-85926c1032d9" />
+<img width="1601" height="900" alt="image" src="https://github.com/user-attachments/assets/8ac7d5fc-79fc-4085-b3b2-cba456876923" />
+
 
 
 
